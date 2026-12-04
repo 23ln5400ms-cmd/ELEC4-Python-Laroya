@@ -1,0 +1,5 @@
+2026-001|Cj Laroya|BSIT IV-B|95.0
+2026-002|Ella Laroya|BSIT IV-B|93.0
+2026-003|Heart Laroya|BSIT IV-B|97.0
+2026-004|Josally Cas|BSIT IV-B|92.0
+2026-005|Cris Laroya|BSIT IV-B|94.0
